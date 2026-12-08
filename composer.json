@@ -1,0 +1,19 @@
+{
+  "name": "denetorus/galaxy-db-migration-sqlite",
+  "description": "SQLite implementation for GalaxyDBMigration.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.4",
+    "ext-pdo_sqlite": "*",
+    "denetorus/galaxy-db-migration": "^0.2.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Galaxy\\DBMigrationSqlite\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "@php tests/acceptance.php"
+  }
+}
